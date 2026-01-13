@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Drum - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid #e9ecef;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .app-name {
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        nav {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .language-toggle {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .language-toggle button {
+            padding: 10px 20px;
+            margin: 0 5px;
+            border: 2px solid #007bff;
+            background-color: #fff;
+            color: #007bff;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .language-toggle button:hover {
+            background-color: #007bff;
+            color: #fff;
+        }
+
+        .language-toggle button.active {
+            background-color: #007bff;
+            color: #fff;
+        }
+
+        .content {
+            display: none;
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.3em;
+            margin: 25px 0 10px 0;
+        }
+
+        p {
+            margin: 15px 0;
+        }
+
+        ul {
+            margin: 15px 0 15px 30px;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        .faq-item {
+            margin: 25px 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            border-left: 4px solid #007bff;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .faq-answer {
+            color: #555;
+        }
+
+        .contact-box {
+            background-color: #e7f3ff;
+            padding: 25px;
+            border-radius: 5px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: #007bff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #e9ecef;
+            text-align: center;
+            color: #6c757d;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Support</h1>
+            <p class="app-name">Air Drum</p>
+        </header>
+
+        <nav>
+            <a href="index.html">Privacy Policy</a>
+            <a href="support.html">Support</a>
+            <a href="terms.html">Terms of Service</a>
+        </nav>
+
+        <div class="language-toggle">
+            <button onclick="switchLanguage('en')" id="btn-en" class="active">English</button>
+            <button onclick="switchLanguage('zh')" id="btn-zh">中文</button>
+        </div>
+
+        <!-- English Version -->
+        <div id="content-en" class="content active">
+            <h2>About Air Drum</h2>
+            <p>Air Drum is a percussion instrument simulation app that transforms your iPhone into virtual drums. Using advanced motion detection technology, you can play drums anywhere, anytime by simply moving your device.</p>
+
+            <h2>Features</h2>
+            <ul>
+                <li><strong>Motion-Based Drumming:</strong> Use your device's sensors to detect drum hits</li>
+                <li><strong>Multiple Drum Sounds:</strong> Choose from various drum types including snare, kick, cymbals, and toms</li>
+                <li><strong>Recording Function:</strong> Record your performances with optional voice/sound overlay</li>
+                <li><strong>Video Export:</strong> Create and share videos of your drum sessions</li>
+                <li><strong>No Login Required:</strong> Start playing immediately with no account needed</li>
+            </ul>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: How do I use Air Drum?</div>
+                <div class="faq-answer">A: Simply open the app and start moving your device as if you're hitting drums. The app will detect your motions and play the corresponding drum sounds. You can customize which drum sounds are assigned to different movements in the settings.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: Why does the app need microphone access?</div>
+                <div class="faq-answer">A: Microphone access is optional and only used if you want to record your voice or other sounds alongside your drum performance. You can still use all other features without granting microphone permission.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: Where are my recordings saved?</div>
+                <div class="faq-answer">A: All recordings and videos are saved locally on your device. Nothing is uploaded to any server. You can find your recordings in the app's recordings section and in your Photos app if you choose to save them there.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: Can I use Air Drum offline?</div>
+                <div class="faq-answer">A: Yes! Air Drum works completely offline. No internet connection is required.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: How do I delete recordings?</div>
+                <div class="faq-answer">A: You can delete recordings directly within the app's recordings list by swiping left on any recording. Videos saved to your Photos app can be deleted from the Photos app.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: The app isn't detecting my movements properly. What should I do?</div>
+                <div class="faq-answer">A: Make sure you're making clear, deliberate movements. Try adjusting the sensitivity settings in the app. Also ensure no case or accessory is interfering with your device's motion sensors.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: Can I customize the drum sounds?</div>
+                <div class="faq-answer">A: The current version includes a selection of professional drum sounds. Sound customization features may be added in future updates.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: Is there a refund policy?</div>
+                <div class="faq-answer">A: Refunds are handled by Apple through the App Store. Please refer to Apple's refund policy or contact Apple Support for refund requests.</div>
+            </div>
+
+            <h2>Contact Us</h2>
+            <div class="contact-box">
+                <p>If you have questions, suggestions, or need support, please contact us:</p>
+                <p><strong>Email:</strong> <a href="mailto:airdrumplay@outlook.com">airdrumplay@outlook.com</a></p>
+                <p>We typically respond within 24-48 hours.</p>
+            </div>
+        </div>
+
+        <!-- Chinese Version -->
+        <div id="content-zh" class="content">
+            <h2>关于 Air Drum</h2>
+            <p>Air Drum 是一款打击乐器模拟应用，可将您的 iPhone 变成虚拟鼓。使用先进的动作检测技术，您可以随时随地通过移动设备来演奏鼓。</p>
+
+            <h2>功能特点</h2>
+            <ul>
+                <li><strong>动作打鼓：</strong>使用设备传感器检测击鼓动作</li>
+                <li><strong>多种鼓声：</strong>可选择军鼓、底鼓、镲片和嗵鼓等多种鼓声</li>
+                <li><strong>录音功能：</strong>录制您的表演，可选择添加人声或其他声音</li>
+                <li><strong>视频导出：</strong>创建并分享您的打鼓视频</li>
+                <li><strong>无需登录：</strong>无需注册账户即可立即开始使用</li>
+            </ul>
+
+            <h2>常见问题</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">问：如何使用 Air Drum？</div>
+                <div class="faq-answer">答：只需打开应用并开始移动设备，就像在击鼓一样。应用会检测您的动作并播放相应的鼓声。您可以在设置中自定义不同动作对应的鼓声。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：为什么应用需要麦克风权限？</div>
+                <div class="faq-answer">答：麦克风权限是可选的，仅在您想要录制人声或其他声音配合打鼓表演时使用。不授予麦克风权限仍可使用其他所有功能。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：录音保存在哪里？</div>
+                <div class="faq-answer">答：所有录音和视频都保存在您的设备本地，不会上传到任何服务器。您可以在应用的录音列表中找到它们，如果您选择保存到照片应用，也可以在照片应用中找到。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：可以离线使用 Air Drum 吗？</div>
+                <div class="faq-answer">答：可以！Air Drum 完全离线运行，不需要网络连接。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：如何删除录音？</div>
+                <div class="faq-answer">答：您可以在应用的录音列表中向左滑动录音来删除。保存到照片应用的视频可以在照片应用中删除。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：应用无法正确检测我的动作，怎么办？</div>
+                <div class="faq-answer">答：请确保您的动作清晰明确。尝试在应用中调整灵敏度设置。还要确保没有保护壳或配件干扰设备的运动传感器。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：可以自定义鼓声吗？</div>
+                <div class="faq-answer">答：当前版本包含多种专业鼓声可供选择。自定义声音功能可能会在未来版本中添加。</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">问：有退款政策吗？</div>
+                <div class="faq-answer">答：退款由 Apple 通过 App Store 处理。请参阅 Apple 的退款政策或联系 Apple 支持申请退款。</div>
+            </div>
+
+            <h2>联系我们</h2>
+            <div class="contact-box">
+                <p>如果您有疑问、建议或需要支持，请联系我们：</p>
+                <p><strong>电子邮件：</strong> <a href="mailto:airdrumplay@outlook.com">airdrumplay@outlook.com</a></p>
+                <p>我们通常会在 24-48 小时内回复。</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Air Drum. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLanguage(lang) {
+            document.querySelectorAll('.content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            document.querySelectorAll('.language-toggle button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+            
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        }
+    </script>
+</body>
+</html>
